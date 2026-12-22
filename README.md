@@ -14,14 +14,21 @@ and base-100 charts.
 
 We work with Python 3.12 on GitHub Codespaces.
 
+Before creating the virtual environment, make sure that
+python3.12-venv is installed. If it is missing, run:
+
+```bash
+sudo apt update
+sudo apt install python3.12-venv
+```
+
+Then create the virtual environment and install the dependencies:
+
 ```bash
 python3.12 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
 ```
-
-If ensurepip is missing, install python3.12-venv before creating
-the virtual environment.
 
 ## Project structure
 

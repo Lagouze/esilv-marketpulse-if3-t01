@@ -132,9 +132,10 @@ For each Issue, the developer starts from an up-to-date `main` and creates a bra
 ## 8. Running and testing the project
 
 We plan to use Python 3.12 on Linux or GitHub Codespaces, with `yfinance`, `dash`, `plotly`, `pytest` and `ruff`. These are the planned commands, which still need to be tested on the new repository.
+See the [README](../README.md#installation) for the installation prerequisites.
 
 ```bash
-python -m venv .venv
+python3.12 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
 bash scripts/run.sh

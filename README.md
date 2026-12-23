@@ -10,6 +10,10 @@ We will use Yahoo Finance to get market data. The results will
 be displayed in a Dash dashboard with performance indicators
 and base-100 charts.
 
+## Project scope
+
+See the [project scope](docs/PROJECT_SCOPE.md) for the financial specifications and project backlog.
+
 ## Installation
 
 We work with Python 3.12 on GitHub Codespaces.

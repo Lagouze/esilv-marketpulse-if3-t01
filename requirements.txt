@@ -3,3 +3,4 @@ dash
 plotly
 pytest
 ruff
+python-dateutil

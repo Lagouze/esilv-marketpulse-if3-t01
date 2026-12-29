@@ -1,4 +1,5 @@
 def index_by_date(prices):
+    """Store the prices in a dictionary, with the date as key."""
     indexed_prices = {}
     for row in prices:
         date = row["date"]
@@ -7,6 +8,7 @@ def index_by_date(prices):
 
 
 def align_series(nvda, amd, ndx):
+    """Only keep the dates that exist in the three series."""
     nvda_dates = index_by_date(nvda)
     amd_dates = index_by_date(amd)
     ndx_dates = index_by_date(ndx)
@@ -28,6 +30,7 @@ def align_series(nvda, amd, ndx):
 
 
 def calculate_daily_returns(prices):
+    """Return in % between each price and the one before."""
     returns = []
     for i in range(1, len(prices)):
         previous = prices[i - 1]["close"]
@@ -46,6 +49,7 @@ def calculate_daily_returns(prices):
 
 
 def calculate_cumulative_returns(prices):
+    """For each date, give the performance in % since the first price."""
     if not prices:
         raise ValueError("No prices available")
     first_price = prices[0]["close"]
@@ -65,6 +69,7 @@ def calculate_cumulative_returns(prices):
 
 
 def calculate_period_return(prices):
+    """Total return in % from the first price to the last one."""
     if len(prices) < 2:
         raise ValueError("Not enough prices")
     start = prices[0]["close"]
@@ -75,6 +80,7 @@ def calculate_period_return(prices):
 
 
 def calculate_base_100(prices):
+    """Rescale the prices to start at 100, so the curves can be compared."""
     if not prices:
         raise ValueError("No prices available")
     initial = prices[0]["close"]
@@ -94,6 +100,7 @@ def calculate_base_100(prices):
 
 
 def calculate_relative_performance(stock, benchmark):
+    """Difference between the stock return and the benchmark return."""
     stock_return = calculate_period_return(stock)
     benchmark_return = calculate_period_return(benchmark)
     return stock_return - benchmark_return

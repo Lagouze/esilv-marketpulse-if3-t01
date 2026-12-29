@@ -116,7 +116,7 @@ and validating their own contribution evidence.
 | --- | --- | --- |
 | Liel2201 | Project scope and market data | Pending individual evidence |
 | Lagouze | Foundations and financial analytics | Pending individual evidence |
-| user-asus | Dashboard and tests | Pending individual evidence |
+| user-asus | Dashboard and tests | [Available](evidence/user-asus/CONTRIBUTION.md) |
 | oranedlrch | CI and final integration | [Available](evidence/oranedlrch/CONTRIBUTION.md) |
 
 Pending entries must be updated once the

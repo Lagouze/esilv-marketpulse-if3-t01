@@ -43,6 +43,11 @@ interactive Dash dashboard.
 | [#14](https://github.com/Lagouze/esilv-marketpulse-if3-t01/pull/14) | oranedlrch | Continuous integration |
 | [#15](https://github.com/Lagouze/esilv-marketpulse-if3-t01/pull/15) | oranedlrch | Final integration and documentation |
 | [#16](https://github.com/Lagouze/esilv-marketpulse-if3-t01/pull/16) | oranedlrch | Individual evidence |
+| [#17](https://github.com/Lagouze/esilv-marketpulse-if3-t01/pull/17) | oranedlrch | Collective final submission |
+| [#18](https://github.com/Lagouze/esilv-marketpulse-if3-t01/pull/18) | user-asus | Individual evidence |
+| [#19](https://github.com/Lagouze/esilv-marketpulse-if3-t01/pull/19) | user-asus | Individual evidence link |
+| [#20](https://github.com/Lagouze/esilv-marketpulse-if3-t01/pull/20) | Lagouze | Individual evidence |
+| [#21](https://github.com/Lagouze/esilv-marketpulse-if3-t01/pull/21) | Liel2201 | Individual evidence |
 
 All pull requests listed above were merged
 following peer approval.
@@ -114,13 +119,10 @@ and validating their own contribution evidence.
 
 | GitHub account | Main workstream | Evidence status |
 | --- | --- | --- |
-| Liel2201 | Project scope and market data | Pending individual evidence |
-| Lagouze | Foundations and financial analytics | Pending individual evidence |
+| Liel2201 | Project scope and market data | [Available](evidence/liel2201/CONTRIBUTION.md) |
+| Lagouze | Foundations and financial analytics | [Available](evidence/Lagouze/CONTRIBUTION.md) |
 | user-asus | Dashboard and tests | [Available](evidence/user-asus/CONTRIBUTION.md) |
 | oranedlrch | CI and final integration | [Available](evidence/oranedlrch/CONTRIBUTION.md) |
-
-Pending entries must be updated once the
-corresponding evidence has been merged.
 
 ## 10. Known limitations
 
@@ -138,12 +140,11 @@ corresponding evidence has been merged.
 - [x] Reproducibility evidence available.
 - [x] Dashboard screenshot available.
 - [x] Orane's individual evidence merged.
-- [ ] Remaining individual evidence collected.
+- [x] Remaining individual evidence collected.
 - [ ] Issue #2 completion reviewed by its assignee.
 - [ ] Final submission requirements checked by the team.
 - [ ] Final CI status verified after all merges.
 - [ ] Collective submission reviewed and validated.
 - [ ] Final submission completed.
 
-This document is a collective submission index.
-It does not replace individual contribution evidence.
+This document is a collective submission index. It does not replace individual contribution evidence.

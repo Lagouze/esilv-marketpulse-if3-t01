@@ -83,7 +83,7 @@ The user will be able to select 1 month, 3 months, 6 months or 1 year. The graph
 
 ## 6. Project structure
 
-We plan to use the following files. We will confirm their names and import paths with Grégoire during M1.
+The structure was planned during M0 and updated after the final integration.
 
 ```text
 README.md
@@ -91,24 +91,29 @@ requirements.txt
 .gitignore
 docs/
     PROJECT_SCOPE.md
+    FINAL_SUBMISSION.md
+    evidence/
 src/
     data/
         yahoo_provider.py
     analytics/
         analytics.py
     app/
+        market.py
         dashboard.py
 tests/
-    test_data.py
+    test_yahoo_provider.py
     test_analytics.py
+    test_market.py
 scripts/
+    install.sh
     run.sh
 .github/
     workflows/
         ci.yml
 ```
 
-`src/data/` downloads and normalizes prices. `src/analytics/` aligns the data and does the calculations. The Dash application uses those modules and displays the results. We will keep the financial formulas and Yahoo Finance calls out of the dashboard presentation code.
+`src/data/` downloads and normalizes prices. `src/analytics/` aligns the data and does the calculations. In `src/app/`, `market.py` prepares the data for the selected period and `dashboard.py` displays the results. We will keep the financial formulas and Yahoo Finance calls out of the dashboard presentation code.
 
 ## 7. Backlog
 
@@ -131,7 +136,7 @@ For each Issue, the developer starts from an up-to-date `main` and creates a bra
 
 ## 8. Running and testing the project
 
-We plan to use Python 3.12 on Linux or GitHub Codespaces, with `yfinance`, `dash`, `plotly`, `pytest` and `ruff`. These are the planned commands, which still need to be tested on the new repository.
+We use Python 3.12 on Linux or GitHub Codespaces, with `yfinance`, `dash`, `plotly`, `python-dateutil`, `pytest` and `ruff`. These commands were tested in GitHub Codespaces.
 See the [README](../README.md#installation) for the installation prerequisites.
 
 ```bash

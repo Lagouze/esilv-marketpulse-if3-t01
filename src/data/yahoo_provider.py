@@ -10,6 +10,7 @@ CANONICAL_TO_YAHOO = {
 
 
 def fetch_yahoo_prices(canonical_ticker):
+    """Download one year of daily prices and remove the invalid ones."""
     symbol = CANONICAL_TO_YAHOO[canonical_ticker]
     if canonical_ticker == "NDX":
         auto_adjust = False

@@ -1,0 +1,16 @@
+=== Official release validation ===
+Mon Dec 28 23:27:53 UTC 2026
+d050515 Merge pull request #15 from Lagouze/feat/issue-7-integration
+d050515d16159f41d9b7667bb4019102e66fe414
+=== Python version ===
+Python 3.12.3
+=== Dependency validation ===
+No broken requirements found.
+=== Unit tests ===
+.................                                                        [100%]
+17 passed in 0.54s
+=== Ruff lint ===
+All checks passed!
+=== Ruff formatting ===
+9 files already formatted
+=== Validation completed successfully ===

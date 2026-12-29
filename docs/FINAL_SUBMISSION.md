@@ -48,6 +48,9 @@ interactive Dash dashboard.
 | [#19](https://github.com/Lagouze/esilv-marketpulse-if3-t01/pull/19) | user-asus | Individual evidence link |
 | [#20](https://github.com/Lagouze/esilv-marketpulse-if3-t01/pull/20) | Lagouze | Individual evidence |
 | [#21](https://github.com/Lagouze/esilv-marketpulse-if3-t01/pull/21) | Liel2201 | Individual evidence |
+| [#22](https://github.com/Lagouze/esilv-marketpulse-if3-t01/pull/22) | Liel2201 | Final submission update |
+| [#23](https://github.com/Lagouze/esilv-marketpulse-if3-t01/pull/23) | Lagouze | Run script and scope corrections |
+| [#24](https://github.com/Lagouze/esilv-marketpulse-if3-t01/pull/24) | Lagouze | Missing docstrings |
 
 All pull requests listed above were merged
 following peer approval.
@@ -71,21 +74,11 @@ the audit on 2026-12-29 were successful.
 The reproducibility evidence records 17 successful
 unit tests.
 
-Final CI status must be checked again before submission.
-
 ## 6. Versioning
 
-The validated application version is:
+The submitted version is [`v1.0.1`](https://github.com/Lagouze/esilv-marketpulse-if3-t01/tree/v1.0.1).
 
-- Git tag: `v1.0.0`
-- Commit: `d050515d16159f41d9b7667bb4019102e66fe414`
-- [Tagged version](https://github.com/Lagouze/esilv-marketpulse-if3-t01/tree/v1.0.0)
-
-The individual evidence was added to main after
-the application version was tagged.
-
-No separate GitHub Release was present during
-the audit. The existing Git tag is preserved.
+It is based on `v1.0.0`, our first stable version. Since then, we have added the run script, the missing docstrings and the final documentation. The calculations did not change.
 
 ## 7. Reproducibility
 
@@ -141,10 +134,9 @@ and validating their own contribution evidence.
 - [x] Dashboard screenshot available.
 - [x] Orane's individual evidence merged.
 - [x] Remaining individual evidence collected.
-- [ ] Issue #2 completion reviewed by its assignee.
-- [ ] Final submission requirements checked by the team.
-- [ ] Final CI status verified after all merges.
-- [ ] Collective submission reviewed and validated.
-- [ ] Final submission completed.
+- [x] Issue #2 completion reviewed by its assignee.
+- [x] Final submission requirements checked by the team.
+
+The last steps (final CI check, version tag and submission) are tracked in [Issue #8](https://github.com/Lagouze/esilv-marketpulse-if3-t01/issues/8).
 
 This document is a collective submission index. It does not replace individual contribution evidence.
